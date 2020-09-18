@@ -24,16 +24,17 @@ ng g module modules/profile/details --project {libraryName}
 
 For applications:
 >
-	- It's best to have a scope or you'll start overwritting shit
-	- projectname-optionalscope-stack/framework
-	- ex gisday-nest // no scope
-	- ex two-valup-nest // with scope
+	* It's best to have a scope or you'll start overwritting shit
+	* projectname-optionalscope-stack/framework
+	* ex gisday-nest // no scope
+	* ex two-valup-nest // with scope
 >
 For libraries:
 >
-	-projectname-scope
-	-ex gisday-ngx
-	-ex gisday-data-api
-	-ex two-valup
+	* projectname-scope
+	* ex gisday-ngx
+	* ex gisday-data-api
+	* ex two-valup
+
 >
 	
