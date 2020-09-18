@@ -31,9 +31,9 @@ For applications:
 >
 For libraries:
 >
-	- projectname-scope
-	- ex gisday-ngx
-	- ex gisday-data-api
-	- ex two-valup
+	-projectname-scope
+	-ex gisday-ngx
+	-ex gisday-data-api
+	-ex two-valup
 >
 	
