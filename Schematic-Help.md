@@ -1,5 +1,5 @@
 # List of schematics
-nx list
+```nx list```
 
 # List @nestjs schematics
 nx list @nestjs/schematics
