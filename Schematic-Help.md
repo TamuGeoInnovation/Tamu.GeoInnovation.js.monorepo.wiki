@@ -30,8 +30,10 @@ For applications:
 	- ex two-valup-nest // with scope
 >
 For libraries:
+>
 	- projectname-scope
 	- ex gisday-ngx
 	- ex gisday-data-api
 	- ex two-valup
+>
 	
