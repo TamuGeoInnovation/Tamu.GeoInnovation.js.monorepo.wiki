@@ -10,7 +10,10 @@
 # Create nest app
 ```ng g @nrwl/nest:application {applicationName} <- this good```
 
-# Generate a nest library / guard / controller / module / whatever
+# Create a nest library
+```ng g @nrwl/nest:library oidc/common```
+
+# Generate a nest guard / controller / module / whatever
 ```ng g @nestjs/schematics:library --source-root libs/{path}/{to}/{lib}```
 
 # Generate Angular app
