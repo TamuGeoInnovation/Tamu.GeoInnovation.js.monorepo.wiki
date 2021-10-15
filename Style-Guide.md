@@ -126,3 +126,76 @@ const arr = [
 return arr;
 ```
 
+
+<a name="white-space--functional-primitive-assignments"></a><a name="4.2"></a>
+[4.2](#white-space--functional-primitive-assignments) Leave a blank line between primitive and object (including functions) variable assignments. Short arrays with only primitive values that fit on the same line can be grouped with primitive values.
+
+```js
+//bad
+
+let peopleCount = 0;
+const spiritAnimals = ['sloth', 'dog', 'panda', 'bird', 'cat', 'honey badger'];
+const people = [{
+  name: 'aaron',
+  ageGroup: 'old'
+}, {
+  name: 'dan',
+  ageGroup: 'old'
+}, {
+  name: 'edgar',
+  ageGroup: 'old'
+}, {
+  name: 'steph',
+  ageGroup: 'old'
+}, {
+  name: 'paul',
+  ageGroup: 'old'
+}, {
+  name: 'payton',
+  ageGroup: 'old'
+}];
+const addtoCount = () => {
+  peopleCount++;
+};
+const youngifiedPeople = people.map((p, i) => {
+  return {...p, ageGroup: 'young', spiritAnimal: spiritAnimals[i]}
+});
+console.log(youngifiedPeople, peopleCount);
+
+
+// good
+
+let peopleCount = 0;
+const spiritAnimals = ['sloth', 'dog', 'panda', 'bird', 'cat', 'honey badger'];
+
+const people = [{
+  name: 'aaron',
+  ageGroup: 'old'
+}, {
+  name: 'dan',
+  ageGroup: 'old'
+}, {
+  name: 'edgar',
+  ageGroup: 'old'
+}, {
+  name: 'steph',
+  ageGroup: 'old'
+}, {
+  name: 'paul',
+  ageGroup: 'old'
+}, {
+  name: 'payton',
+  ageGroup: 'old'
+}];
+
+const addtoCount = () => {
+  peopleCount++;
+};
+
+const youngifiedPeople = people.map((p, i) => {
+  return {...p, ageGroup: 'young', spiritAnimal: spiritAnimals[i]}
+});
+
+console.log(youngifiedPeople, peopleCount);
+
+```
