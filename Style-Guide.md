@@ -54,6 +54,10 @@ import { SomeComponent } from '../../../../components/some-component/component';
 import esri = __esri;
 ```
 
+<a name="imports--unused"></a><a name="2.2"></a>
+[2.2](#imports--unused) Remove unused imports from files. Prevents import statement pollution and build-time errors. Some TypeORM entities, for example, with certain relationship in particular cause angular build issues if they were once used as types but the logic has since been removed but the import remained. The offending import is difficult to track down.
+
+
 ## Programming Pattern
 
 <a name="programming-pattern--general"></a><a name="3.1"></a>
