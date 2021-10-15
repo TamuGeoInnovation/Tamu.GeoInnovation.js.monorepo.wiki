@@ -2,10 +2,13 @@ The point of this style guide, while short, is to attempt and enforce code consi
 
 ## Prettier
 
-The project includes a configuration file for the Prettier package that ensures that code is more or less in the same formatting style. Configure your IDE to run prettier on document save.
+<a name="prettier--general"></a><a name="1.1"></a>
+[1.1](#prettier--general) The project includes a configuration file for the Prettier package that ensures that code is more or less in the same formatting style. Configure your IDE to run prettier on document save.
 
 
-## Import Statement Ordering
+## Imports
+<a name="imports--ordering"></a><a name="2.1"></a>
+[2.1](#imports--ordering) Group and order imports statements using the following criteria
 
 1. First-party dependencies
     -  Dependencies part of the "batteries included" package from framework such as `@angular`, `@nest`, etc
@@ -53,14 +56,16 @@ import esri = __esri;
 
 ## Programming Pattern
 
-Prefer declarative vs. imperative programming patterns where ever possible. Declarative programming is often times far more self-descriptive and readable while having the added benefit of reducing areas of potential bugs. `for` loops do have their place, but they should not be the default go-to's when iterating through data unless there's a good reason to use them (i.e. asynchronicity and `break`ing).
+<a name="programming-pattern--general"></a><a name="3.1"></a>
+[3.1](#programming-pattern--general) Prefer declarative vs. imperative programming patterns where ever possible. Declarative programming is often times far more self-descriptive and readable while having the added benefit of reducing areas of potential bugs. `for` loops do have their place, but they should not be the default go-to's when iterating through data unless there's a good reason to use them (i.e. asynchronicity and `break`ing).
 
 [Reading resource](https://ui.dev/imperative-vs-declarative-programming/)
 
 
 ## White Space
 
-Borrowed from airbnb's style guide: Leave a blank line after blocks and before the next statement.
+<a name="white-space--blocks"></a><a name="4.1"></a>
+[4.1](#white-space--blocks) Borrowed from airbnb's style guide: Leave a blank line after blocks and before the next statement.
 
 ```js
 // bad
