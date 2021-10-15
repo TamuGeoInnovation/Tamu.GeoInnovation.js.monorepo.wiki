@@ -1,5 +1,3 @@
-# Style Guide
-
 The point of this style guide, while short, is to attempt and enforce code consistency and improve readability. Most of of the style issues are solved by `eslint` and `tslint` rules which throw either errors or warnings when a rule has been violated. There are a few unique code styles borrowed from other popular style guides or unique to the repo based on recurring readability issues. For everything else, you should use Prettier.
 
 ## Prettier
